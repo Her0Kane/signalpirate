@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#262f3d"/>
+    <stop offset="1" stop-color="#11151c"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f4f7fa"/>
+    <stop offset="0.55" stop-color="#c4cdd8"/>
+    <stop offset="1" stop-color="#7d8a99"/>
+  </linearGradient>
+  <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7d8a99"/>
+    <stop offset="0.35" stop-color="#f4f7fa"/>
+    <stop offset="1" stop-color="#7d8a99"/>
+  </linearGradient>
+  <linearGradient id="bone" gradientUnits="userSpaceOnUse" x1="80" y1="40" x2="180" y2="190">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.6" stop-color="#eef2f7"/>
+    <stop offset="1" stop-color="#c3cedb"/>
+  </linearGradient>
+  <filter id="glow" x="-1" y="-1" width="3" height="3">
+    <feGaussianBlur stdDeviation="4"/>
+  </filter>
+  <clipPath id="skullclip">
+    <circle cx="128" cy="98" r="52"/>
+    <rect x="90" y="116" width="76" height="34" rx="17"/>
+    <rect x="101" y="126" width="54" height="54" rx="14"/>
+  </clipPath>
+</defs>
+<rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bg)"/>
+<rect x="9.5" y="9.5" width="237" height="237" rx="52.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="3"/>
+<line x1="91.1" y1="136.0" x2="164.9" y2="184.0" stroke="#0a0d12" stroke-width="20" stroke-linecap="round"/>
+<line x1="91.1" y1="136.0" x2="164.9" y2="184.0" stroke="#1d84c9" stroke-width="13" stroke-linecap="round"/>
+<g transform="translate(91.10 136.04) rotate(-147.00) scale(0.95)" stroke="#0a0d12" stroke-width="3.2" stroke-linejoin="round">
+  <path d="M0 -7 L11 -10 L11 10 L0 7 Z" fill="#1d84c9"/>
+  <rect x="10" y="-14" width="28" height="28" rx="5.5" fill="#4fc3f7"/>
+  <rect x="13" y="-10.5" width="22" height="5.5" rx="2.75" fill="#ffffff" fill-opacity="0.35" stroke="none"/>
+  <rect x="17" y="2.5" width="2.4" height="9.5" fill="#1d84c9" stroke="none"/>
+  <rect x="22" y="2.5" width="2.4" height="9.5" fill="#1d84c9" stroke="none"/>
+  <rect x="27" y="2.5" width="2.4" height="9.5" fill="#1d84c9" stroke="none"/>
+  <rect x="38" y="-9.5" width="6" height="19" rx="1.5" fill="#7d8a99"/>
+  <path d="M44 -6.5 H59 V6.5 H44 Z" fill="url(#metal)"/>
+  <rect x="55.5" y="-6.5" width="3.5" height="13" fill="#151a23" stroke="none"/>
+  <path d="M59 -6.5 H63 C70 -6.5 74 -2.5 74 0 C74 2.5 70 6.5 63 6.5 H59 Z" fill="url(#metal)"/>
+</g>
+<g transform="translate(164.90 183.96) rotate(33.00) scale(0.95)" stroke="#0a0d12" stroke-width="3.2" stroke-linejoin="round">
+  <path d="M0 -7 L11 -10 L11 10 L0 7 Z" fill="#1d84c9"/>
+  <rect x="10" y="-14" width="28" height="28" rx="5.5" fill="#4fc3f7"/>
+  <rect x="13" y="-10.5" width="22" height="5.5" rx="2.75" fill="#ffffff" fill-opacity="0.35" stroke="none"/>
+  <rect x="17" y="2.5" width="2.4" height="9.5" fill="#1d84c9" stroke="none"/>
+  <rect x="22" y="2.5" width="2.4" height="9.5" fill="#1d84c9" stroke="none"/>
+  <rect x="27" y="2.5" width="2.4" height="9.5" fill="#1d84c9" stroke="none"/>
+  <rect x="38" y="-9.5" width="6" height="19" rx="1.5" fill="#7d8a99"/>
+  <path d="M44 -6.5 H59 V6.5 H44 Z" fill="url(#metal)"/>
+  <rect x="55.5" y="-6.5" width="3.5" height="13" fill="#151a23" stroke="none"/>
+  <path d="M59 -6.5 H63 C70 -6.5 74 -2.5 74 0 C74 2.5 70 6.5 63 6.5 H59 Z" fill="url(#metal)"/>
+</g>
+<line x1="164.9" y1="136.0" x2="91.1" y2="184.0" stroke="#0a0d12" stroke-width="20" stroke-linecap="round"/>
+<line x1="164.9" y1="136.0" x2="91.1" y2="184.0" stroke="#169a52" stroke-width="13" stroke-linecap="round"/>
+<g transform="translate(164.90 136.04) rotate(-33.00) scale(0.95)" stroke="#0a0d12" stroke-width="3.2" stroke-linejoin="round">
+  <path d="M0 -7 L11 -10 L11 10 L0 7 Z" fill="#169a52"/>
+  <rect x="10" y="-14" width="28" height="28" rx="5.5" fill="#3ddc84"/>
+  <rect x="13" y="-10.5" width="22" height="5.5" rx="2.75" fill="#ffffff" fill-opacity="0.35" stroke="none"/>
+  <rect x="17" y="2.5" width="2.4" height="9.5" fill="#169a52" stroke="none"/>
+  <rect x="22" y="2.5" width="2.4" height="9.5" fill="#169a52" stroke="none"/>
+  <rect x="27" y="2.5" width="2.4" height="9.5" fill="#169a52" stroke="none"/>
+  <rect x="38" y="-9.5" width="6" height="19" rx="1.5" fill="#7d8a99"/>
+  <path d="M44 -6.5 H59 V6.5 H44 Z" fill="url(#metal)"/>
+  <rect x="55.5" y="-6.5" width="3.5" height="13" fill="#151a23" stroke="none"/>
+  <path d="M59 -6.5 H63 C70 -6.5 74 -2.5 74 0 C74 2.5 70 6.5 63 6.5 H59 Z" fill="url(#metal)"/>
+</g>
+<g transform="translate(91.10 183.96) rotate(147.00) scale(0.95)" stroke="#0a0d12" stroke-width="3.2" stroke-linejoin="round">
+  <path d="M0 -7 L11 -10 L11 10 L0 7 Z" fill="#169a52"/>
+  <rect x="10" y="-14" width="28" height="28" rx="5.5" fill="#3ddc84"/>
+  <rect x="13" y="-10.5" width="22" height="5.5" rx="2.75" fill="#ffffff" fill-opacity="0.35" stroke="none"/>
+  <rect x="17" y="2.5" width="2.4" height="9.5" fill="#169a52" stroke="none"/>
+  <rect x="22" y="2.5" width="2.4" height="9.5" fill="#169a52" stroke="none"/>
+  <rect x="27" y="2.5" width="2.4" height="9.5" fill="#169a52" stroke="none"/>
+  <rect x="38" y="-9.5" width="6" height="19" rx="1.5" fill="#7d8a99"/>
+  <path d="M44 -6.5 H59 V6.5 H44 Z" fill="url(#metal)"/>
+  <rect x="55.5" y="-6.5" width="3.5" height="13" fill="#151a23" stroke="none"/>
+  <path d="M59 -6.5 H63 C70 -6.5 74 -2.5 74 0 C74 2.5 70 6.5 63 6.5 H59 Z" fill="url(#metal)"/>
+</g>
+<g fill="#0a0d12" stroke="#0a0d12" stroke-width="10" stroke-linejoin="round"><circle cx="128" cy="98" r="52"/><rect x="90" y="116" width="76" height="34" rx="17"/><rect x="101" y="126" width="54" height="54" rx="14"/></g>
+<g fill="url(#bone)"><circle cx="128" cy="98" r="52"/><rect x="90" y="116" width="76" height="34" rx="17"/><rect x="101" y="126" width="54" height="54" rx="14"/></g>
+<ellipse cx="150" cy="105" rx="16" ry="15" fill="#151a23"/>
+<circle cx="150" cy="105" r="9" fill="#4fc3f7" opacity="0.7" filter="url(#glow)"/>
+<circle cx="150" cy="105" r="5.5" fill="#4fc3f7"/>
+<circle cx="148" cy="103" r="1.8" fill="#ffffff"/>
+<g clip-path="url(#skullclip)">
+  <line x1="60" y1="126" x2="196" y2="64" stroke="#151a23" stroke-width="7"/>
+</g>
+<ellipse cx="106" cy="105" rx="20" ry="19" fill="#151a23" stroke="#0a0d12" stroke-width="2"/>
+<path d="M93 98 Q100 90 112 91" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round"/>
+<path d="M128 125 L120 140 Q128 144 136 140 Z" fill="#151a23" stroke="#151a23" stroke-width="2" stroke-linejoin="round"/>
+<line x1="115" y1="155" x2="115" y2="174" stroke="#151a23" stroke-width="4" stroke-linecap="round"/>
+<line x1="128" y1="155" x2="128" y2="174" stroke="#151a23" stroke-width="4" stroke-linecap="round"/>
+<line x1="141" y1="155" x2="141" y2="174" stroke="#151a23" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

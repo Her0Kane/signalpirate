@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#262f3d"/>
+    <stop offset="1" stop-color="#11151c"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f4f7fa"/>
+    <stop offset="0.55" stop-color="#c4cdd8"/>
+    <stop offset="1" stop-color="#7d8a99"/>
+  </linearGradient>
+  <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7d8a99"/>
+    <stop offset="0.35" stop-color="#f4f7fa"/>
+    <stop offset="1" stop-color="#7d8a99"/>
+  </linearGradient>
+  <linearGradient id="bone" gradientUnits="userSpaceOnUse" x1="80" y1="40" x2="180" y2="190">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.6" stop-color="#eef2f7"/>
+    <stop offset="1" stop-color="#c3cedb"/>
+  </linearGradient>
+  <filter id="glow" x="-1" y="-1" width="3" height="3">
+    <feGaussianBlur stdDeviation="4"/>
+  </filter>
+  <clipPath id="tileclip"><rect x="8" y="8" width="240" height="240" rx="54"/></clipPath>
+  <linearGradient id="hookmetal" gradientUnits="userSpaceOnUse" x1="58" y1="0" x2="174" y2="0">
+    <stop offset="0" stop-color="#c4cdd8"/>
+    <stop offset="0.5" stop-color="#f4f7fa"/>
+    <stop offset="1" stop-color="#7d8a99"/>
+  </linearGradient>
+</defs>
+<rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bg)"/>
+<rect x="9.5" y="9.5" width="237" height="237" rx="52.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="3"/>
+<g clip-path="url(#tileclip)"><g transform="rotate(14 128 140)">
+  <path d="M154 214 C154 240 184 244 214 290" fill="none" stroke="#0a0d12" stroke-width="28" stroke-linecap="round"/>
+  <path d="M154 214 C154 240 184 244 214 290" fill="none" stroke="#1d84c9" stroke-width="20" stroke-linecap="round"/>
+</g></g>
+<g transform="rotate(14 128 140)">
+<path d="M154 168 V104 A38 38 0 0 0 78 104 V120" fill="none" stroke="#0a0d12" stroke-width="34" stroke-linejoin="round"/>
+<path d="M154 168 V104 A38 38 0 0 0 78 104 V120" fill="none" stroke="url(#hookmetal)" stroke-width="26"/>
+<g stroke="#0a0d12" stroke-width="5" stroke-linejoin="round">
+  <rect x="65.0" y="120" width="26" height="7" fill="#151a23"/>
+  <path d="M65.0 127 H91.0 V132 L81 154 Q78 158 75 154 L65.0 132 Z" fill="url(#hookmetal)"/>
+  <rect x="138" y="164" width="32" height="10" rx="2" fill="#7d8a99"/>
+  <path d="M132 174 H176 L179 214 H129 Z" fill="#4fc3f7"/>
+</g>
+</g>
+
+</svg>

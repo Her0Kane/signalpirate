@@ -1,0 +1,5 @@
+// SignalPirate resources, compiled by build.bat.
+// Icon ID 1 is the first icon group, so Explorer and the taskbar use it for SignalPirate.exe.
+// wabm.c loads it as IDI_APPICON.
+
+1 ICON "assets\\signalpirate.ico"

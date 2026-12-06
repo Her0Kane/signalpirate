@@ -1,0 +1,110 @@
+﻿[2026-12-01 20:55:57.623] === SpotifyDiscordGuardService starting ===
+[2026-12-01 20:55:57.641] OS: Microsoft Windows NT 10.0.26300.0 | BaseDir: C:\A+\windows audio bay manager\src\bin\Debug\net8.0-windows\
+[2026-12-01 20:55:57.643] Registry HKCU\Software\Microsoft\Multimedia\Audio\UserDuckingPreference: 3
+[2026-12-01 20:55:57.832] Baseline Active Endpoint [Render]: Speakers (3- Razer Kraken V4 Pro - Game) ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-01 20:55:58.002] Baseline Active Endpoint [Render]: 3 - SAMSUNG (AMD High Definition Audio Device) ({0.0.0.00000000}.{41021ea5-d0e3-4c9e-84e7-eb4897c86c93})
+[2026-12-01 20:55:58.129] Baseline Active Endpoint [Render]: Speakers (Steam Streaming Speakers) ({0.0.0.00000000}.{b08d28ad-2a91-4f8e-88e5-ac053b6943b0})
+[2026-12-01 20:55:58.262] Baseline Active Endpoint [Render]: Speakers (3- Razer Kraken V4 Pro - Chat) ({0.0.0.00000000}.{e6b41353-dfe0-43a0-ac90-667d9add019e})
+[2026-12-01 20:55:58.386] Baseline Active Endpoint [Render]: Speakers (Steam Streaming Microphone) ({0.0.0.00000000}.{f358ac3e-144e-47c0-a8e6-6c7f1ba7417d})
+[2026-12-01 20:55:58.663] Baseline Active Endpoint [Render]: Speakers (Realtek(R) Audio) ({0.0.0.00000000}.{f4dfbec9-5b0a-4ad7-83a0-3b6bc113246f})
+[2026-12-01 20:55:58.893] Baseline Active Endpoint [Render]: Realtek Digital Output (Realtek(R) Audio) ({0.0.0.00000000}.{ffb39e33-8e3f-410e-a0e7-f9b77c7e260b})
+[2026-12-01 20:55:58.898] Baseline Default [Render/Console]: Speakers (3- Razer Kraken V4 Pro - Game) ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-01 20:55:58.903] Baseline Default [Render/Multimedia]: Speakers (3- Razer Kraken V4 Pro - Game) ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-01 20:55:58.907] Baseline Default [Render/Communications]: Speakers (3- Razer Kraken V4 Pro - Game) ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-01 20:55:59.013] Baseline Active Endpoint [Capture]: Microphone (USB Condenser Microphone) ({0.0.1.00000000}.{c8c640b2-afe1-43ba-bb1a-7340727a0b99})
+[2026-12-01 20:55:59.108] Baseline Active Endpoint [Capture]: Microphone (3- Razer Kraken V4 Pro - Chat) ({0.0.1.00000000}.{db0e80b7-7c5b-451c-b0a2-f1035cda27ae})
+[2026-12-01 20:55:59.198] Baseline Active Endpoint [Capture]: Microphone (Steam Streaming Microphone) ({0.0.1.00000000}.{f541468d-19b9-4e83-a465-6fb30c96fe1c})
+[2026-12-01 20:55:59.201] Baseline Default [Capture/Console]: Microphone (3- Razer Kraken V4 Pro - Chat) ({0.0.1.00000000}.{db0e80b7-7c5b-451c-b0a2-f1035cda27ae})
+[2026-12-01 20:55:59.204] Baseline Default [Capture/Multimedia]: Microphone (3- Razer Kraken V4 Pro - Chat) ({0.0.1.00000000}.{db0e80b7-7c5b-451c-b0a2-f1035cda27ae})
+[2026-12-01 20:55:59.206] Baseline Default [Capture/Communications]: Microphone (3- Razer Kraken V4 Pro - Chat) ({0.0.1.00000000}.{db0e80b7-7c5b-451c-b0a2-f1035cda27ae})
+[2026-12-01 20:55:59.215] Baseline Discord processes already running: PIDs [17292, 8908, 17080, 17020, 18064, 18504]
+[2026-12-01 20:55:59.820] Session appeared (Discovered): App=Spotify PID=24680 Flow=Render State=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)" ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-01 20:55:59.826] Spotify aggregate state: None -> AudioSessionStateInactive on "Speakers (3- Razer Kraken V4 Pro - Game)" (DiscordCaptureActive=False, ContinuousMicSec=0.0s)
+[2026-12-01 21:20:14.606] Session appeared (CreatedEvent): App=Discord PID=18504 Flow=Render State=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)" ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-01 21:20:14.608] DiscordEvent #1: Discord render session opened on "Speakers (3- Razer Kraken V4 Pro - Game)" (State=AudioSessionStateInactive)
+[2026-12-01 21:20:14.633] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 21:20:43.844] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 21:37:17.235] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 21:37:17.638] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:38:45.318] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:38:46.963] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:39:12.633] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:39:14.267] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:41:00.020] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:41:01.391] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:41:05.841] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:41:06.505] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:43:46.258] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:43:49.065] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:44:17.903] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:44:19.907] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:49:17.109] DeviceAdded: "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-01 22:49:17.111] DeviceStateChanged: "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045}) -> Active
+[2026-12-01 22:49:17.113] DefaultDeviceChanged: Flow=Capture Role=Console -> "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-01 22:49:17.114] DefaultDeviceChanged: Flow=Capture Role=Multimedia -> "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-01 22:49:17.115] DefaultDeviceChanged: Flow=Capture Role=Communications -> "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-01 22:49:18.933] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:49:20.463] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:49:42.801] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:49:43.032] Session appeared (Discovered): App=Discord PID=18064 Flow=Render State=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Chat)" ({0.0.0.00000000}.{e6b41353-dfe0-43a0-ac90-667d9add019e})
+[2026-12-01 22:49:43.032] DiscordEvent #2: Discord render session opened on "Speakers (3- Razer Kraken V4 Pro - Chat)" (State=AudioSessionStateActive)
+[2026-12-01 22:49:43.035] Session appeared (Discovered): App=Discord PID=18064 Flow=Capture State=AudioSessionStateActive Device="Microphone (USB Condenser Microphone)" ({0.0.1.00000000}.{c8c640b2-afe1-43ba-bb1a-7340727a0b99})
+[2026-12-01 22:49:43.035] DiscordEvent #2: Discord capture session opened on "Microphone (USB Condenser Microphone)" (State=AudioSessionStateActive)
+[2026-12-01 22:49:43.039] DiscordEvent #2: Discord mic capture became Active on "Microphone (USB Condenser Microphone)"
+[2026-12-01 22:49:46.474] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:49:47.773] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:49:48.962] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:49:59.929] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:50:00.978] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:50:01.491] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:50:02.461] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:50:17.473] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:50:18.550] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:58:27.816] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:58:29.979] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:58:43.158] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:58:43.491] Session appeared (CreatedEvent): App=Discord PID=18064 Flow=Render State=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)" ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-01 22:58:43.492] DiscordEvent #3: Discord render session opened on "Speakers (3- Razer Kraken V4 Pro - Game)" (State=AudioSessionStateActive)
+[2026-12-01 22:58:59.459] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 22:59:31.787] Session appeared (CreatedEvent): App=Discord PID=18504 Flow=Render State=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)" ({0.0.0.00000000}.{41021ea5-d0e3-4c9e-84e7-eb4897c86c93})
+[2026-12-01 22:59:31.787] DiscordEvent #4: Discord render session opened on "3 - SAMSUNG (AMD High Definition Audio Device)" (State=AudioSessionStateInactive)
+[2026-12-01 22:59:31.801] Session appeared (CreatedEvent): App=Discord PID=18064 Flow=Render State=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)" ({0.0.0.00000000}.{41021ea5-d0e3-4c9e-84e7-eb4897c86c93})
+[2026-12-01 22:59:31.802] DiscordEvent #4: Discord render session opened on "3 - SAMSUNG (AMD High Definition Audio Device)" (State=AudioSessionStateInactive)
+[2026-12-01 22:59:31.814] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 22:59:31.851] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-01 22:59:31.963] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-01 22:59:36.818] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:01.294] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:01.297] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:01.696] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:06.710] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:12.840] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 23:00:13.081] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:24.721] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:48.287] Session appeared (CreatedEvent): App=Spotify PID=24680 Flow=Render State=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)" ({0.0.0.00000000}.{41021ea5-d0e3-4c9e-84e7-eb4897c86c93})
+[2026-12-01 23:00:48.322] SessionStateChanged: App=Spotify PID=24680 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:48.434] Spotify aggregate state: AudioSessionStateInactive -> AudioSessionStateActive on "3 - SAMSUNG (AMD High Definition Audio Device)" (DiscordCaptureActive=True, ContinuousMicSec=665.4s)
+[2026-12-01 23:00:51.690] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:00:52.098] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:01:08.142] SessionStateChanged: App=Spotify PID=24680 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:01:08.184] SessionStateChanged: App=Spotify PID=24680 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 23:02:05.624] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateInactive Device="Microphone (USB Condenser Microphone)"
+[2026-12-01 23:02:05.789] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-01 23:02:06.081] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:02:17.162] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:03:08.598] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:03:08.999] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:04:22.724] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:04:22.946] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-01 23:04:22.996] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateActive Device="Microphone (USB Condenser Microphone)"
+[2026-12-01 23:04:22.997] DiscordEvent #5: Discord capture session Active on "Microphone (USB Condenser Microphone)"
+[2026-12-01 23:04:23.278] DiscordEvent #5: Discord mic capture became Active on "Microphone (USB Condenser Microphone)"
+[2026-12-01 23:04:25.719] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateInactive Device="Microphone (USB Condenser Microphone)"
+[2026-12-01 23:04:25.856] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-01 23:04:37.181] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:07:11.549] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:07:36.769] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-01 23:15:25.177] SessionStateChanged: App=Spotify PID=24680 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)"
+[2026-12-01 23:15:25.205] Spotify aggregate state: AudioSessionStateActive -> AudioSessionStateInactive on "Speakers (3- Razer Kraken V4 Pro - Game)" (DiscordCaptureActive=False, ContinuousMicSec=0.0s)
+[2026-12-01 23:15:25.207] Spotify paused at 23:15:25 with no nearby Discord trigger (secSinceDiscord=661.9s) — manual pause respected.
+[2026-12-02 00:52:16.753] SessionStateChanged: App=Spotify PID=24680 Flow=Render NewState=AudioSessionStateExpired Device="Speakers (3- Razer Kraken V4 Pro - Game)"

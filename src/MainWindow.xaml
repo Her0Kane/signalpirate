@@ -1,0 +1,127 @@
+<Window x:Class="SignalPirate.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SignalPirate" Height="760" Width="1040"
+        Loaded="Window_Loaded" Closed="Window_Closed">
+    <Window.Resources>
+        <DataTemplate x:Key="DeviceRowTemplate">
+            <Grid Margin="2,3">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="190"/>
+                    <ColumnDefinition Width="52"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Column="0" Text="{Binding DisplayName}"
+                           VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,12,0"/>
+
+                <CheckBox Grid.Column="1" Content="Mute"
+                          IsChecked="{Binding IsMuted, Mode=OneWay}"
+                          VerticalAlignment="Center" Margin="0,0,12,0"
+                          Click="DeviceMute_Click"/>
+
+                <Slider Grid.Column="2" Minimum="0" Maximum="100"
+                        Value="{Binding VolumePercent, Mode=OneWay}"
+                        IsMoveToPointEnabled="True"
+                        VerticalAlignment="Center"
+                        PreviewMouseLeftButtonDown="DeviceVolumeSlider_PreviewMouseLeftButtonDown"
+                        PreviewMouseLeftButtonUp="DeviceVolumeSlider_PreviewMouseLeftButtonUp"
+                        ValueChanged="DeviceVolumeSlider_ValueChanged"/>
+
+                <TextBlock Grid.Column="3" Text="{Binding VolumeLabel}"
+                           VerticalAlignment="Center" HorizontalAlignment="Right"
+                           FontWeight="SemiBold"/>
+            </Grid>
+        </DataTemplate>
+    </Window.Resources>
+
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Row 0 & 1: Playback Devices -->
+        <DockPanel Grid.Row="0" Margin="0,0,0,6">
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                <Button Content="Set Playback Default" Padding="8,2" Margin="0,0,6,0"
+                        Click="SetPlaybackDefault_Click"/>
+                <Button Content="Refresh Bay" Padding="8,2"
+                        Click="Refresh_Click"/>
+            </StackPanel>
+            <TextBlock Text="PLAYBACK DEVICES — drag a program onto a device to route it"
+                       FontWeight="Bold" VerticalAlignment="Center"/>
+        </DockPanel>
+        <ListBox Grid.Row="1" x:Name="PlaybackDevicesList" AllowDrop="True"
+                 HorizontalContentAlignment="Stretch"
+                 ItemTemplate="{StaticResource DeviceRowTemplate}"
+                 Drop="DeviceList_Drop" DragOver="DeviceList_DragOver"/>
+
+        <!-- Row 2 & 3: Programs -->
+        <DockPanel Grid.Row="2" Margin="0,10,0,6">
+            <TextBlock x:Name="BayActionStatusText" DockPanel.Dock="Right"
+                       Foreground="#555555" VerticalAlignment="Center"/>
+            <TextBlock Text="PROGRAMS (audio sessions) — drag these onto a device"
+                       FontWeight="Bold" VerticalAlignment="Center"/>
+        </DockPanel>
+        <ListBox Grid.Row="3" x:Name="ProgramsList"
+                 PreviewMouseLeftButtonDown="ProgramsList_PreviewMouseLeftButtonDown"
+                 PreviewMouseMove="ProgramsList_PreviewMouseMove"/>
+
+        <!-- Row 4 & 5: Recording Devices -->
+        <DockPanel Grid.Row="4" Margin="0,10,0,6">
+            <Button Content="Set Recording Default" DockPanel.Dock="Right" Padding="8,2"
+                    Click="SetRecordingDefault_Click"/>
+            <TextBlock Text="RECORDING DEVICES"
+                       FontWeight="Bold" VerticalAlignment="Center"/>
+        </DockPanel>
+        <ListBox Grid.Row="5" x:Name="RecordingDevicesList" AllowDrop="True"
+                 HorizontalContentAlignment="Stretch"
+                 ItemTemplate="{StaticResource DeviceRowTemplate}"
+                 Drop="DeviceList_Drop" DragOver="DeviceList_DragOver"/>
+
+        <!-- Row 6: Spotify + Discord Guard Panel -->
+        <Border Grid.Row="6" Margin="0,12,0,0" Padding="12,10"
+                Background="#F5F7FA" BorderBrush="#CBD2D9" BorderThickness="1" CornerRadius="4">
+            <StackPanel>
+                <DockPanel Margin="0,0,0,6">
+                    <TextBlock x:Name="GuardLogPathText" DockPanel.Dock="Right"
+                               FontSize="11" Foreground="#616E7C" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="SPOTIFY + DISCORD GUARD" FontWeight="Bold"
+                                   VerticalAlignment="Center" Margin="0,0,16,0"/>
+                        <CheckBox x:Name="GuardEnabledCheckBox"
+                                  Content="Enable Guard"
+                                  IsChecked="True"
+                                  FontWeight="SemiBold"
+                                  VerticalAlignment="Center" Margin="0,0,18,0"
+                                  Checked="GuardEnabledCheckBox_Changed"
+                                  Unchecked="GuardEnabledCheckBox_Changed"/>
+                        <CheckBox x:Name="AutoResumeCheckBox"
+                                  Content="Auto-resume fallback on Discord pause"
+                                  IsChecked="True"
+                                  VerticalAlignment="Center"
+                                  Checked="AutoResumeCheckBox_Changed"
+                                  Unchecked="AutoResumeCheckBox_Changed"/>
+                    </StackPanel>
+                </DockPanel>
+
+                <TextBlock x:Name="GuardStatusText"
+                           Text="Guard idle (diagnostic logging active)."
+                           TextWrapping="Wrap" Foreground="#1F2933"/>
+
+                <Border x:Name="GuardHintBorder" Visibility="Collapsed"
+                        Margin="0,6,0,0" Padding="8,5"
+                        Background="#FFFBEA" BorderBrush="#F7C948" BorderThickness="1" CornerRadius="3">
+                    <TextBlock x:Name="GuardHintText" TextWrapping="Wrap" Foreground="#7C5E10"/>
+                </Border>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

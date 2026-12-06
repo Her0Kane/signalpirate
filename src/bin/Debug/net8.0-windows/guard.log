@@ -1,0 +1,89 @@
+﻿[2026-12-02 00:56:45.700] === SpotifyDiscordGuardService starting ===
+[2026-12-02 00:56:45.714] OS: Microsoft Windows NT 10.0.26300.0 | BaseDir: C:\A+\windows audio bay manager\src\bin\Debug\net8.0-windows\
+[2026-12-02 00:56:45.715] Registry HKCU\Software\Microsoft\Multimedia\Audio\UserDuckingPreference: 3
+[2026-12-02 00:56:45.913] Baseline Active Endpoint [Render]: Speakers (3- Razer Kraken V4 Pro - Game) ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-02 00:56:46.100] Baseline Active Endpoint [Render]: 3 - SAMSUNG (AMD High Definition Audio Device) ({0.0.0.00000000}.{41021ea5-d0e3-4c9e-84e7-eb4897c86c93})
+[2026-12-02 00:56:46.226] Baseline Active Endpoint [Render]: Speakers (Steam Streaming Speakers) ({0.0.0.00000000}.{b08d28ad-2a91-4f8e-88e5-ac053b6943b0})
+[2026-12-02 00:56:46.399] Baseline Active Endpoint [Render]: Speakers (3- Razer Kraken V4 Pro - Chat) ({0.0.0.00000000}.{e6b41353-dfe0-43a0-ac90-667d9add019e})
+[2026-12-02 00:56:46.529] Baseline Active Endpoint [Render]: Speakers (Steam Streaming Microphone) ({0.0.0.00000000}.{f358ac3e-144e-47c0-a8e6-6c7f1ba7417d})
+[2026-12-02 00:56:46.809] Baseline Active Endpoint [Render]: Speakers (Realtek(R) Audio) ({0.0.0.00000000}.{f4dfbec9-5b0a-4ad7-83a0-3b6bc113246f})
+[2026-12-02 00:56:47.047] Baseline Active Endpoint [Render]: Realtek Digital Output (Realtek(R) Audio) ({0.0.0.00000000}.{ffb39e33-8e3f-410e-a0e7-f9b77c7e260b})
+[2026-12-02 00:56:47.054] Baseline Default [Render/Console]: Speakers (3- Razer Kraken V4 Pro - Game) ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-02 00:56:47.059] Baseline Default [Render/Multimedia]: Speakers (3- Razer Kraken V4 Pro - Game) ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-02 00:56:47.065] Baseline Default [Render/Communications]: Speakers (3- Razer Kraken V4 Pro - Game) ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-02 00:56:47.206] Baseline Active Endpoint [Capture]: Microphone (Usb Audio Device) ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-02 00:56:47.360] Baseline Active Endpoint [Capture]: Microphone (USB Condenser Microphone) ({0.0.1.00000000}.{c8c640b2-afe1-43ba-bb1a-7340727a0b99})
+[2026-12-02 00:56:47.506] Baseline Active Endpoint [Capture]: Microphone (3- Razer Kraken V4 Pro - Chat) ({0.0.1.00000000}.{db0e80b7-7c5b-451c-b0a2-f1035cda27ae})
+[2026-12-02 00:56:47.615] Baseline Active Endpoint [Capture]: Microphone (Steam Streaming Microphone) ({0.0.1.00000000}.{f541468d-19b9-4e83-a465-6fb30c96fe1c})
+[2026-12-02 00:56:47.619] Baseline Default [Capture/Console]: Microphone (Usb Audio Device) ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-02 00:56:47.623] Baseline Default [Capture/Multimedia]: Microphone (Usb Audio Device) ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-02 00:56:47.627] Baseline Default [Capture/Communications]: Microphone (Usb Audio Device) ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-02 00:56:47.638] Baseline Discord processes already running: PIDs [17292, 8908, 17080, 17020, 18064, 18504]
+[2026-12-02 00:56:48.410] Session appeared (Discovered): App=Discord PID=18504 Flow=Render State=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)" ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-02 00:56:48.412] DiscordEvent #1: Discord render session opened on "Speakers (3- Razer Kraken V4 Pro - Game)" (State=AudioSessionStateInactive)
+[2026-12-02 00:56:48.413] Session appeared (Discovered): App=Discord PID=18064 Flow=Render State=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Game)" ({0.0.0.00000000}.{06f6cc96-1e1a-48e0-a34f-67e70446e372})
+[2026-12-02 00:56:48.413] DiscordEvent #1: Discord render session opened on "Speakers (3- Razer Kraken V4 Pro - Game)" (State=AudioSessionStateInactive)
+[2026-12-02 00:56:48.415] Session appeared (Discovered): App=Discord PID=18504 Flow=Render State=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)" ({0.0.0.00000000}.{41021ea5-d0e3-4c9e-84e7-eb4897c86c93})
+[2026-12-02 00:56:48.415] DiscordEvent #1: Discord render session opened on "3 - SAMSUNG (AMD High Definition Audio Device)" (State=AudioSessionStateInactive)
+[2026-12-02 00:56:48.416] Session appeared (Discovered): App=Discord PID=18064 Flow=Render State=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)" ({0.0.0.00000000}.{41021ea5-d0e3-4c9e-84e7-eb4897c86c93})
+[2026-12-02 00:56:48.416] DiscordEvent #1: Discord render session opened on "3 - SAMSUNG (AMD High Definition Audio Device)" (State=AudioSessionStateInactive)
+[2026-12-02 00:56:48.418] Session appeared (Discovered): App=Discord PID=18064 Flow=Render State=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Chat)" ({0.0.0.00000000}.{e6b41353-dfe0-43a0-ac90-667d9add019e})
+[2026-12-02 00:56:48.419] DiscordEvent #1: Discord render session opened on "Speakers (3- Razer Kraken V4 Pro - Chat)" (State=AudioSessionStateInactive)
+[2026-12-02 00:56:48.421] Session appeared (Discovered): App=Discord PID=18064 Flow=Capture State=AudioSessionStateInactive Device="Microphone (USB Condenser Microphone)" ({0.0.1.00000000}.{c8c640b2-afe1-43ba-bb1a-7340727a0b99})
+[2026-12-02 00:56:48.422] DiscordEvent #1: Discord capture session opened on "Microphone (USB Condenser Microphone)" (State=AudioSessionStateInactive)
+[2026-12-02 01:47:27.384] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:47:27.491] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-02 01:47:27.513] DiscordEvent #2: Discord mic capture became Active on "Microphone (USB Condenser Microphone)"
+[2026-12-02 01:47:27.768] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateActive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:47:27.770] DiscordEvent #2: Discord capture session Active on "Microphone (USB Condenser Microphone)"
+[2026-12-02 01:47:38.603] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:47:39.631] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:47:45.662] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:48:03.040] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:48:05.141] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:48:12.818] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:48:13.849] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:48:31.012] DeviceStateChanged: "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045}) -> NotPresent
+[2026-12-02 01:48:31.042] DefaultDeviceChanged: Flow=Capture Role=Console -> "Microphone (3- Razer Kraken V4 Pro - Chat)" ({0.0.1.00000000}.{db0e80b7-7c5b-451c-b0a2-f1035cda27ae})
+[2026-12-02 01:48:31.058] DefaultDeviceChanged: Flow=Capture Role=Multimedia -> "Microphone (3- Razer Kraken V4 Pro - Chat)" ({0.0.1.00000000}.{db0e80b7-7c5b-451c-b0a2-f1035cda27ae})
+[2026-12-02 01:48:31.065] DefaultDeviceChanged: Flow=Capture Role=Communications -> "Microphone (3- Razer Kraken V4 Pro - Chat)" ({0.0.1.00000000}.{db0e80b7-7c5b-451c-b0a2-f1035cda27ae})
+[2026-12-02 01:48:31.906] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateInactive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:48:32.341] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateActive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:48:32.343] DiscordEvent #3: Discord capture session Active on "Microphone (USB Condenser Microphone)"
+[2026-12-02 01:48:33.048] DeviceStateChanged: "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045}) -> Active
+[2026-12-02 01:48:33.087] DefaultDeviceChanged: Flow=Capture Role=Console -> "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-02 01:48:33.092] DefaultDeviceChanged: Flow=Capture Role=Multimedia -> "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-02 01:48:33.096] DefaultDeviceChanged: Flow=Capture Role=Communications -> "Microphone (Usb Audio Device)" ({0.0.1.00000000}.{22060ccd-d738-4c77-9e2e-386409f5d045})
+[2026-12-02 01:48:33.904] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateInactive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:48:34.362] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateActive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:48:34.363] DiscordEvent #4: Discord capture session Active on "Microphone (USB Condenser Microphone)"
+[2026-12-02 01:49:50.358] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:49:51.348] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:49:52.052] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:49:53.148] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:52:45.529] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:52:47.641] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:53:06.981] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateInactive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:53:07.474] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-02 01:53:07.885] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:53:08.077] DiscordEvent #5: Discord mic capture became Active on "Microphone (USB Condenser Microphone)"
+[2026-12-02 01:53:08.598] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-02 01:53:09.234] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateActive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:53:09.235] DiscordEvent #5: Discord capture session Active on "Microphone (USB Condenser Microphone)"
+[2026-12-02 01:53:20.957] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:54:02.684] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:54:04.435] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:55:39.715] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateInactive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:55:40.109] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 01:55:40.111] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-02 01:55:40.596] DiscordEvent #6: Discord mic capture became Active on "Microphone (USB Condenser Microphone)"
+[2026-12-02 01:55:41.305] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateActive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-02 01:55:41.589] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateActive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 01:55:41.590] DiscordEvent #6: Discord capture session Active on "Microphone (USB Condenser Microphone)"
+[2026-12-02 01:55:51.485] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 02:02:11.162] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 02:02:31.282] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 02:07:34.361] SessionStateChanged: App=Discord PID=18064 Flow=Capture NewState=AudioSessionStateInactive Device="Microphone (USB Condenser Microphone)"
+[2026-12-02 02:07:35.374] SessionStateChanged: App=Discord PID=18064 Flow=Render NewState=AudioSessionStateInactive Device="Speakers (3- Razer Kraken V4 Pro - Chat)"
+[2026-12-02 02:07:36.279] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateActive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
+[2026-12-02 02:07:45.874] SessionStateChanged: App=Discord PID=18504 Flow=Render NewState=AudioSessionStateInactive Device="3 - SAMSUNG (AMD High Definition Audio Device)"
